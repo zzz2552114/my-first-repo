@@ -1,0 +1,4 @@
+Now it's 2026/2/13 22:10, the 1st time I use git and github.
+So I think it's worth to remember and congratulate.
+I'm editing this file in the vim and I love it more than VScode, It's smooth for me.
+And now I'll push it online to my github repo.
